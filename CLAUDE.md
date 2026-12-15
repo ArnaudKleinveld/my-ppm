@@ -25,6 +25,8 @@ This repo is registered in `~/.config/ppm/sources.list`. Repos are processed in 
 
 ## Current Packages
 
+- **forge-trader** — Installs `~/.config/zsh/forge-trader-backup-alert.zsh`, which runs once on the first `precmd` (after Powerlevel10k instant prompt) to warn on backup failures (`OFFSITE_BACKUP_FAILED`, `ALERT-backup-norgate-leak`) and Norgate licence-lapse purge deadlines (`NORGATE-PURGED`).
+- **gemini** — Global `GEMINI.md` system context for `agy` (`~/.gemini/GEMINI.md`).
 - **ghostty** — Overrides pde-ppm ghostty config. Uses `bell-features = system` (audible system bell) instead of the default visual bell icon in tabs.
 - **podman** — Overrides pdt-ppm podman package to add missing `vfkit` dependency on macOS. Without it, `podman machine start` fails. Upstream fix: [maxcole/pdt-ppm#3](https://github.com/maxcole/pdt-ppm/pull/3) — remove this override once merged.
 
